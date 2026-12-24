@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Values from stock darwin DevicesAndroidOverlay / AospFrameworkResOverlay (OS3.0.308.0). -->
+<resources>
+    <!-- Centered punch-hole camera, 1220x2656 panel. -->
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M 0,0 H -37 V 150 H 37 V 0 H 0 Z</string>
+    <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">@string/config_mainBuiltInDisplayCutout</string>
+    <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+
+    <dimen name="rounded_corner_radius">190px</dimen>
+    <dimen name="rounded_corner_radius_top">190px</dimen>
+    <dimen name="rounded_corner_radius_bottom">190px</dimen>
+    <dimen name="rounded_corner_content_padding">100px</dimen>
+
+    <dimen name="status_bar_height_default">150px</dimen>
+    <dimen name="status_bar_height_portrait">150px</dimen>
+
+    <!-- panel0-backlight is 0..16383; brightness curve comes from vendor displayconfig. -->
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.000366256</item>
+    <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
+    <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.055854</item>
+    <item name="config_screenBrightnessDimFloat" format="float" type="dimen">0.000366256</item>
+    <bool name="config_automatic_brightness_available">true</bool>
+
+    <!-- Ultrasonic under-display fingerprint: center x, center y, radius (px). -->
+    <array name="config_udfps_sensor_props" translatable="false">
+        <item>610</item>
+        <item>1970</item>
+        <item>81</item>
+    </array>
+    <bool name="config_is_powerbutton_fps">false</bool>
+
+    <!-- 60/90/120 Hz panel. -->
+    <integer name="config_defaultPeakRefreshRate">120</integer>
+    <integer name="config_defaultRefreshRate">120</integer>
+
+    <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+</resources>
