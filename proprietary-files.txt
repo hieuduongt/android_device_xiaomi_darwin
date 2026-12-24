@@ -1239,7 +1239,6 @@ odm/lib64/libauthsecret_empty-nxp.so
 odm/lib64/libdynamicelvss.so
 odm/lib64/libFaceUnlock.so
 odm/lib64/libfcell.so
-odm/lib64/libframemasterintf.so
 odm/lib64/libhandgesture.arcsoft.so
 odm/lib64/libheichal.so
 odm/lib64/libIntelligentFocus.so
@@ -1280,7 +1279,6 @@ odm/lib64/libtriplecam_video_optical_zoom.so
 odm/lib64/libvsim.so
 odm/lib64/libwa_widelens_undistort.so
 odm/lib64/libxmi_slow_motion_mein.so
-odm/lib64/vendor.xiaomi.hardware.framemaster-V1-ndk.so
 odm/lib64/vendor.xiaomi.hardware.miauthsecretd-V1-ndk.so
 odm/lib64/vendor.xiaomi.hardware.micrtk-V1-ndk_platform.so
 odm/lib64/vendor.xiaomi.hardware.mikeybag-impl.so
