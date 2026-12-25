@@ -33,7 +33,6 @@ PRODUCT_PACKAGES += \
     Catback \
     PetalCam \
     PetalPower \
-    PetalTunerStub \
     PetalAppCenterApks \
     PetalAssistantStub
 
