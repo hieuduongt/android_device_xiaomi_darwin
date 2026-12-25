@@ -55,5 +55,8 @@ PRODUCT_COPY_FILES += \
 TARGET_ODM_PROP += $(DEVICE_PATH)/configs/properties/odm.prop
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/configs/properties/system.prop
 
+# VINTF
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/compatibility_matrix.darwin.xml
+
 # Inherit from the proprietary version
 include vendor/xiaomi/darwin/BoardConfigVendor.mk
