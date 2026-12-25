@@ -1236,7 +1236,6 @@ odm/lib64/libaispalgoprocessor.so
 odm/lib64/libarc.ion.so
 odm/lib64/libarc_aisp.so
 odm/lib64/libauthsecret_empty-nxp.so
-odm/lib64/libdynamicelvss.so
 odm/lib64/libFaceUnlock.so
 odm/lib64/libfcell.so
 odm/lib64/libhandgesture.arcsoft.so
