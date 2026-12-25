@@ -4,6 +4,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from extract_utils.fixups_blob import (
+    blob_fixup,
+    blob_fixups_user_type,
+)
 from extract_utils.fixups_lib import (
     lib_fixups,
     lib_fixups_user_type,
@@ -26,9 +30,22 @@ lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
 }
 
+blob_fixups: blob_fixups_user_type = {
+    (
+        'odm/etc/camera/enhance_motiontuning.xml',
+        'odm/etc/camera/motiontuning.xml',
+        'odm/etc/camera/snsc_bokeh_motiontuning.xml',
+        'odm/etc/camera/snsc_enhance_motiontuning.xml',
+        'odm/etc/camera/snsc_motiontuning.xml',
+        'odm/etc/camera/snsc_noface_motiontuning.xml',
+    ): blob_fixup()
+        .regex_replace(r'<\?xml=version', '<?xml version'),
+}  # fmt: skip
+
 module = ExtractUtilsModule(
     'darwin',
     'xiaomi',
+    blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
     check_elf=False,
